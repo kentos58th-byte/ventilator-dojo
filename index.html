@@ -1402,7 +1402,7 @@ function openSim(){ simReturn=cur==='sim'?'kogi':cur; go('sim'); }
 /* ▼ GitHub版で設定する項目 ▼
    SHARE_URL : QRコードにするURL（空なら、GitHub Pagesで開いたときのURLを自動で使う）
    LOG_URL   : Google Apps Script のウェブアプリURL（空なら記録・アンケートは送信しない） */
-const CONFIG={SHARE_URL:'',LOG_URL:''};
+const CONFIG={SHARE_URL:'',LOG_URL:'https://script.google.com/macros/s/AKfycbyF0fTXZWNdjbhVXMW1PRtXC7w5VF3QMxRsdCDt0PdbqwQXgXXinxG9EdsbFHBCn-aK/exec'};
 const ARTIFACT_URL='https://claude.ai/artifact/7VuJzT27rZYBZ3RbsJz1zx';
 if(!S.sid){S.sid=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);save();}
 
